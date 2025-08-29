@@ -78,6 +78,5 @@ for (const btn of copyBtn) {
 // clear all button 
 getIdFunc("clear-history-btn").addEventListener("click", function () {
   getIdFunc("history-container").innerHTML = "";
-  getIdFunc("history-container").classList.remove("pt-6");
 });
 
